@@ -1,8 +1,8 @@
 # Présentation du module
-## Présentation__
+## __Présentation
 ***
 Notre module permet à l'utilisateur de s'inscrire sur une plateforme de discussion vocale et textuelle pour les étudiants et le corps enseignant de l'ephec. Nous gérons à la fois l'inscription, la connexion et la gestion des rôles. Car oui, notre application qui est similaire à discord permet de donner des rôles aux utilisateurs pour restreindre leurs actions pour qu'il n'y ait pas de débordements !
-## Utilisation de l'application :__
+## __Utilisation de l'application :
 ***
 ![projet1](https://user-images.githubusercontent.com/64152057/150156423-1540ecdb-cfa6-4722-88ba-7d1dcda72353.png)
 
