@@ -1,0 +1,2 @@
+Notre projet consiste à développer un logiciel de communication écrite et vocale pour Mr. Dubruille et l’établissement d’enseignement supérieur « EPHEC ». Il sera réalisé à partir de plusieurs modules développés par plusieurs équipes d’étudiants.
+Il nous a été demandé de développer un module permettant à l’utilisateur de s’inscrire et s’authentifier. Nous devons également contrôler/restreindre les actions de l’utilisateur en lui attribuant un rôle.
