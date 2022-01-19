@@ -1,5 +1,3 @@
-Présentation du projet:
-
 Nous allons développer une application de chat textuel similaire à l’application Discord. Pour ce faire, nous aurons besoin de coder certaines fonctionnalités :
 -	Un chatbot qui recevra des informations de divers domaines/ liées aux données du logiciels
 -	Un gestionnaire de fichiers
