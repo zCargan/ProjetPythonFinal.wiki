@@ -45,7 +45,7 @@
 
 
 **Diagramme d'architecture**
-* [Diagramme d'd'architecture][diagramme]
+* [Diagramme d'architecture][diagramme]
 
 
 
