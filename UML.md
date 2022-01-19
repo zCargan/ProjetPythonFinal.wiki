@@ -1,0 +1,1 @@
+[Diagramme UML](lucid.app/lucidchart/4b2136db-7ede-4604-9624-5ab8790a0293/edit?invitationId=inv_fe0aa0f8-9b83-483f-a8fd-48d2641eb7ff&page=0_0#)
