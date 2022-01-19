@@ -8,10 +8,10 @@
 [orga]: https://github.com/zCargan/ProjetPythonFinal/wiki/Organisation-du-travail
 [source]: https://github.com/zCargan/ProjetPythonFinal/wiki/Niveau-documentation-des-sources
 **Diagramme UML**
-[Lien vers le diagramme][lien lucid.app]
+* [Lien vers le diagramme][lien lucid.app]
+* [Explication du diagramme][Explication]
 
 
-
-
-* [lien lucid.app]: https://github.com/zCargan/ProjetPythonFinal/wiki/Diagramme
+[explication]: https://github.com/zCargan/ProjetPythonFinal/wiki/Explication-du-diagramme
+[lien lucid.app]: https://github.com/zCargan/ProjetPythonFinal/wiki/Diagramme
 
