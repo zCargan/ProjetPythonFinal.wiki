@@ -1,0 +1,1 @@
+Nous n’avons pas de budget étant donné que ce projet sera réalisé dans le cadre d’un cours en « Développement informatique II » à l’EPHEC. Les développeurs seront des étudiants de l’EPHEC en apprentissage et le coach est un enseignant.
