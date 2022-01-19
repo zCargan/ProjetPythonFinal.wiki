@@ -1,0 +1,1 @@
+Ce logiciel sera exclusivement utilisé par notre client, d’autres membres du corps enseignant à l’EPHEC ainsi que tous les étudiants en section « Technologie de l’informatique » de cette même école.
