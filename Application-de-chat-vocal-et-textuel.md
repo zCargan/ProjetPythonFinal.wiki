@@ -1,4 +1,4 @@
-# Présentation du module
+# Module d'inscription et de connexion
 ## __Présentation
 ***
 Notre module permet à l'utilisateur de s'inscrire sur une plateforme de discussion vocale et textuelle pour les étudiants et le corps enseignant de l'ephec. Nous gérons à la fois l'inscription, la connexion et la gestion des rôles. Car oui, notre application qui est similaire à discord permet de donner des rôles aux utilisateurs pour restreindre leurs actions pour qu'il n'y ait pas de débordements !
