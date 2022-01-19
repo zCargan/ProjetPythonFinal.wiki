@@ -1,4 +1,3 @@
-1
 Présentation du projet:
 
 Nous allons développer une application de chat textuel similaire à l’application Discord. Pour ce faire, nous aurons besoin de coder certaines fonctionnalités :
@@ -16,10 +15,6 @@ La documentation est super importante. Elle permet de comprendre comment fonctio
 La PEP-8 contient l’ensemble des bonnes conventions de codage. Il représente un peu la bible des bonnes pratiques, et en essentiel pour la réalisation d’un projet
 -	Programmation défensive : except ou raise :
 La programmation défensive permet de coder de manière à anticiper les différents problèmes. En empêchant les erreurs « à la source », on se soulage de soucis futurs lors du développement du projet
-
-Niveau organisation de travail :
-Il est important d’avoir un endroit où l’on dépose le projet au fur et à mesure du développement. Cet endroit servira de back up en cas de soucis, et permet à l’équipe de constater l’avancement du projet. (Github)
-Un autre outil intéressant est de réaliser un Trello. Le Trello regroupe l’ensemble des étapes nécessaire pour la réalisation du projet. Dedans, on liste les étapes qui doivent être faites, les étapes en cours de réalisation par l’équipe et les étapes ayant déjà été validées.
 
 Niveau documentation des sources :
 Il est important d’avoir un endroit où noter les sources de bonnes documentations que l’on trouve sur internet. Grâce à cela, si un membre du groupe rencontre un souci pour le développement d’une partie d’un autre membre du groupe, il peut consulter le document sur internet pour essayer de débugger sa partie.
