@@ -33,7 +33,7 @@
 [Présentation]: https://github.com/zCargan/ProjetPythonFinal/wiki/Pr%C3%A9sentation-du-projet
 [orga]: https://github.com/zCargan/ProjetPythonFinal/wiki/Organisation-du-travail
 [source]: https://github.com/zCargan/ProjetPythonFinal/wiki/Niveau-documentation-des-sources
-**Diagramme UML**
+**Diagramme de classes**
 * [Lien vers le diagramme][lien lucid.app]
 * [Explication du diagramme][explication]
 
