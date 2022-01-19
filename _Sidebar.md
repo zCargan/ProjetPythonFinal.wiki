@@ -50,9 +50,9 @@
 
 **Démonstration de l'application**
 
-* [page][Page de démo]
+* [Page de la démonstration][Page]
 
 
-[Page de démo]: https://github.com/zCargan/ProjetPythonFinal/wiki/Application-de-chat-vocal-et-textuel
+[Page]: https://github.com/zCargan/ProjetPythonFinal/wiki/Application-de-chat-vocal-et-textuel
 
 [diagramme]: https://github.com/zCargan/ProjetPythonFinal/wiki/Diagramme-d'architecture
