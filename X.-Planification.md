@@ -1,0 +1,1 @@
+En termes de réunions, une réunion hebdomadaire aura lieu avec le client pour qu’il constate l’avancement du projet. Le client nous a également indiqué certaines deadlines strictes afin de finir ce projet dans les temps.
