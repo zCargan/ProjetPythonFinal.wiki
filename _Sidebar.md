@@ -6,9 +6,17 @@
 
 
 **Cahier des charges**
-[Présentation du client][1]
-[Présentation du projet][2]
-[Présentation du projet][2]
+* [Présentation du client][1]
+* [Présentation du projet][2]
+* [Objectif du client][3]
+* [Intervenants][4]
+* [Cibles utilisateurs][5]
+* [Demandes fonctionnelles][6]
+* [Contraintes][7]
+* [Charte graphique ergonomique][8]
+* [Enveloppe budgétaire][9]
+* [Planification][10]
+
 
 
 [1]: https://github.com/zCargan/ProjetPythonFinal/wiki/I.-Pr%C3%A9sentation-du-client
