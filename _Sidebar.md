@@ -2,8 +2,10 @@
 
 * [Présentation][Présentation]
 * [Organisation du travail][orga]
+* [Documentation des sources][source]
 
 [Présentation]: https://github.com/zCargan/ProjetPythonFinal/wiki/Pr%C3%A9sentation-du-projet
 [orga]: https://github.com/zCargan/ProjetPythonFinal/wiki/Organisation-du-travail
+[source]: https://github.com/zCargan/ProjetPythonFinal/wiki/Niveau-documentation-des-sources
 **Diagramme UML**
 
