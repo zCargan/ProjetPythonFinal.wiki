@@ -16,6 +16,5 @@ La PEP-8 contient l’ensemble des bonnes conventions de codage. Il représente 
 -	Programmation défensive : except ou raise :
 La programmation défensive permet de coder de manière à anticiper les différents problèmes. En empêchant les erreurs « à la source », on se soulage de soucis futurs lors du développement du projet
 
-Niveau documentation des sources :
-Il est important d’avoir un endroit où noter les sources de bonnes documentations que l’on trouve sur internet. Grâce à cela, si un membre du groupe rencontre un souci pour le développement d’une partie d’un autre membre du groupe, il peut consulter le document sur internet pour essayer de débugger sa partie.
+
 
