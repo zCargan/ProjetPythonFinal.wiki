@@ -1,0 +1,1 @@
+Notre client est Monsieur X. Dubruille, professeur à l’établissement d’enseignement supérieur « EPHEC ». Il communique souvent avec les élèves qu’il soutient dans le cadre du cours de « Développement en Informatique II ».
