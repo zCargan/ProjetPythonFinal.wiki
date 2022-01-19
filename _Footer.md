@@ -1,1 +1,1 @@
-![](https://ephec-my.sharepoint.com/:i:/g/personal/he201890_students_ephec_be/EWMijXtnXeJBkNo1XuPSXLIBl9sIljXPz8MgF-rCTZBrog?e=C6jltF)
+![Diagramme d'architecture](https://user-images.githubusercontent.com/64152057/150153007-bca5f784-7477-45ab-b950-12705581b448.png)
