@@ -13,6 +13,22 @@ Cette première fenêtre permet à l'utilisateur, de se connecter à l'aide de s
 
 ![projet2](https://user-images.githubusercontent.com/64152057/150157565-58b2cad0-319c-4210-914f-88b695404621.png)
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 * L'utilisateur n'est pas encore inscrit. Il lui suffit d'accéder à cette fenêtre depuis la fenêtre de connexion en cliquant sur "Sign In". Il devra renseigner : son username, son mot de passe, son adresse mail et la réponse à une question secrète.
 
 
