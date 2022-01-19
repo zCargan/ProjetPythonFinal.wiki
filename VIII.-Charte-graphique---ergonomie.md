@@ -1,0 +1,1 @@
+Au niveau ergonomie, le logiciel doit être simple d’utilisation, l’utilisateur doit se sentir à l’aise avec l’interface. Pour ce faire, nous allons utiliser de l’orange et du blanc pour faire référence à l’établissement EPHEC
