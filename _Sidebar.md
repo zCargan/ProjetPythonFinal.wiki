@@ -56,3 +56,8 @@
 [Page]: https://github.com/zCargan/ProjetPythonFinal/wiki/Application-de-chat-vocal-et-textuel
 
 [diagramme]: https://github.com/zCargan/ProjetPythonFinal/wiki/Diagramme-d'architecture
+
+
+**Tests Unitaires**
+
+*Explications des tests unitaires*
