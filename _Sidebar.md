@@ -48,9 +48,6 @@
 * [Diagramme d'architecture][diagramme]
 
 
-**Démonstration de l'application**
-
-* [Page de la démonstration][Page]
 
 
 [Page]: https://github.com/zCargan/ProjetPythonFinal/wiki/Application-de-chat-vocal-et-textuel
