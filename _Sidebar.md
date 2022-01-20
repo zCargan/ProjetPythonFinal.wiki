@@ -60,7 +60,7 @@
 
 **Tests Unitaires**
 
-*[Explications des tests unitaires][ut]
+* [Explications des tests unitaires][ut]
 
 
 [ut]: https://github.com/zCargan/ProjetPythonFinal/wiki/Test-Unitaire
